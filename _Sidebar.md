@@ -1,0 +1,4 @@
+Settings
+   - Bridge
+   - Flags
+   - Informations

@@ -2,6 +2,9 @@
     <img alt="Bridge Settings" src="https://raw.githubusercontent.com/virthue/virthue/refs/heads/main/docs/screenshots/Settings_Bridge.png" />
 </p>
 
+> [!NOTE]
+> Please note that some apps (including the **official Hue app** from Philips) currently do **not allow connections** to virthue. [More information](https://github.com/virthue/virthue/wiki/Connection:-TLS)
+
 <table width="100%">
 	<tr>
 		<td>

@@ -61,7 +61,7 @@
 			<code>Random</code>
 		</td>
 		<td>
-			Set the id of the presented hue bridge.
+			Set the id of the presented hue bridge. With the "refresh"-Button, you can randomly create a new bridge id.
 		</td>
 	</tr>
 	<tr>
@@ -80,7 +80,7 @@
 			<code>Random</code>
 		</td>
 		<td>
-			Set the mac address of the presented hue bridge.
+			Set the mac address of the presented hue bridge. With the "refresh"-Button, you can randomly create a new mac address.
 		</td>
 	</tr>
 	<tr>

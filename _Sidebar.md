@@ -1,4 +1,4 @@
 Settings
    - Bridge
    - Flags
-   - Informations
+   - [Informations](https://github.com/virthue/virthue/wiki/Settings:-About)
